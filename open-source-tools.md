@@ -12,6 +12,7 @@ A living list of open source tools recommended and used by our community in Winc
 - [Pi-hole](https://pi-hole.net) - Network wide ad blocking and local DNS
 - [Proxmox](https://proxmox.com) - Open source virtualization platform
 - [WireGuard](https://wireguard.com) - Fast, modern VPN
+- [Technitium DNS](https://technitium.com/dns) - Full featured self hosted DNS server with ad blocking and DNS over HTTPS support
 
 ## Identity & Access Management
 - [FreeIPA](https://www.freeipa.org) - Integrated identity and authentication for Linux environments
@@ -21,6 +22,9 @@ A living list of open source tools recommended and used by our community in Winc
 
 ## Password Management
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - Lightweight self hosted Bitwarden compatible password server
+
+## Secrets Management
+- [HashiCorp Vault](https://vaultproject.io) - Widely adopted secrets management platform
 
 ## Media
 - [Jellyfin](https://jellyfin.org) - Fully open source media server and streaming platform
@@ -36,6 +40,7 @@ A living list of open source tools recommended and used by our community in Winc
 ## AI & Local LLMs
 - [Ollama](https://ollama.ai) - Run large language models locally
 - [Open WebUI](https://openwebui.com) - Browser based interface for local LLMs
+- [LM Studio](https://lmstudio.ai) - User friendly desktop application for running local language models
 
 ## Contributing
 Have a tool to add? Drop it in our Discord and we'll add it together.
