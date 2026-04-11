@@ -22,6 +22,10 @@ A living list of open source tools recommended and used by our community in Winc
 ## Password Management
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - Lightweight self hosted Bitwarden compatible password server
 
+## Media
+- [Jellyfin](https://jellyfin.org) - Fully open source media server and streaming platform
+- [Emby](https://emby.media) - Self hosted media server with open source roots
+
 ## Finance
 - [Actual Budget](https://actualbudget.com) - Local first personal finance and budgeting
 
