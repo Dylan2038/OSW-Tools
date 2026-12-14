@@ -42,5 +42,13 @@ A living list of open source tools recommended and used by our community in Winc
 - [Open WebUI](https://openwebui.com) - Browser based interface for local LLMs
 - [LM Studio](https://lmstudio.ai) - User friendly desktop application for running local language models
 
+## Web Browsers
+
+- [LibreWolf](https://librewolf.net/) - A privacy-focused, hardened fork of Firefox.
+
+## Weather
+
+- [Breezy Weather](https://github.com/breezy-weather/breezy-weather) - A free and open source Android weather app.
+
 ## Contributing
 Have a tool to add? Drop it in our Discord and we'll add it together.
